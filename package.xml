@@ -36,13 +36,11 @@
     <!--[ Info ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
 
     <description>Addon example that's easy to make your own.</description>
-    <name>Minimal</name>
+    <name>LaserJoints</name>
 
     <!--[ Tags ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
 
-    <tag>Template</tag>
-    <tag>Minimal</tag>
-    <tag>Example</tag>
+    <tag>LaserCutting</tag>
 
     <!--[ Maintainers ]――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
 
@@ -68,7 +66,7 @@
 
     <!--[ Icon ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
 
-    <icon>freecad/Minimal/Resources/Icons/Logo.svg</icon>
+    <icon>freecad/LaserJoints/Resources/Icons/Logo.svg</icon>
 
     <!--[ Urls ]―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――-->
 
